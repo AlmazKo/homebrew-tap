@@ -1,6 +1,6 @@
 cask "modest" do
   version "0.1"
-  sha256 "362bebd700bd200bcf20d5765fa5e5c775bc1fbfd2c2805d6607be84266f4cf4"
+  sha256 "c04020a6b08785ac074a68982842b2828c721263af3526e9366adf35f25fd371"
 
   url "https://github.com/AlmazKo/Modest/releases/download/v#{version}/Modest-#{version}.dmg"
   name "Modest"
@@ -12,6 +12,7 @@ cask "modest" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :tahoe
 
   app "Modest.app"
