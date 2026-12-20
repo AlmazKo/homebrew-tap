@@ -1,6 +1,6 @@
 cask "modest" do
-  version "0.2"
-  sha256 "7c223ddd7cd97a308bf6b127bca3e110fc8621e18351bb090bd28ffd8937d0a0"
+  version "0.3"
+  sha256 "ffdad4fb5af4d71fb485cfe3a40ed40cfa7b1412592f704c7639b9ed6d6bc2ff"
 
   url "https://github.com/AlmazKo/Modest/releases/download/v#{version}/Modest-#{version}.dmg"
   name "Modest"
